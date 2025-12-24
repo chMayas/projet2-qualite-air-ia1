@@ -1,0 +1,4 @@
+envIA1/
+__pycache__/
+*.pyc
+backend/models/*.pkl
